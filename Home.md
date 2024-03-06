@@ -7,7 +7,7 @@ Követelményelemzés és tervezés
 * [Nem funkcionális specifikáció](https://github.com/Giodibi/Simcity/wiki/Nem-funkcion%C3%A1lis-specifik%C3%A1ci%C3%B3)
 * [Felhasználói eset diagram](https://github.com/Giodibi/Simcity/wiki/Felhaszn%C3%A1l%C3%B3i-eset-diagram)
 * [Felhasználói történetek](https://github.com/Giodibi/Simcity/wiki/Felhaszn%C3%A1l%C3%B3i-t%C3%B6rt%C3%A9netek)
-* [Osztály diagram](https://github.com/szofttech-c-2023/group-12/seg-fault/-/wikis/Oszt%C3%A1ly-diagram)
+* [Osztály diagram](https://github.com/Giodibi/Simcity/wiki/Oszt%C3%A1ly-diagram)
 * [Komponens diagram](https://github.com/szofttech-c-2023/group-12/seg-fault/-/wikis/Komponens-diagram)
 * [Felhasználói felület terv (mockupok)](https://github.com/szofttech-c-2023/group-12/seg-fault/-/wikis/User%20Interface%20tervezet)
 * [Meeting minutes](https://github.com/szofttech-c-2023/group-12/seg-fault/-/wikis/Meeting-minutes)
