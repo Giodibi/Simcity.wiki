@@ -1,0 +1,1 @@
+![Felhasználói eset diagram](https://i.imgur.com/i3NiGmz.png)
